@@ -1,0 +1,3 @@
+"Example","Question about the sessions","Evidence needed","What the earlier schedule provides"
+"1","How many individual sessions in the collection start on a weekend?","Each session's local start date and evidence that the schedule covers all sessions in the collection.","The initial task calls for start dates. Dates in the rows that are present cannot establish that no session was omitted."
+"2","How many sessions in the collection have a stated duration greater than zero and no longer than one hour?","Exact start and end times to calculate each duration, plus evidence that all sessions in the collection were considered.","Even if the schedule lists every session, a start date alone does not establish its duration."
